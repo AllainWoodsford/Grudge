@@ -55,3 +55,15 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Grudge: build output, local settings and anything recorded on a real PC
+build/
+*.exe
+*.pfx
+*.cer
+grudge-config.json
+*-log.txt
+*.jsonl
+HANDOVER*.md
+backup-*/
+harness-data/
